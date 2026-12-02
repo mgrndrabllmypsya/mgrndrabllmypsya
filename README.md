@@ -3,8 +3,14 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
+- 🎓 Information Technology student at Politeknik Negeri Jember
+- 💻 Interested in Web Development and Backend Development
+- 🛠️ Working with Python, Java, Node.js, MySQL, and Bootstrap
+- ☁️ Familiar with Google Cloud, Git, and VS Code
+- 🌱 Currently exploring Python for data analysis
+- 🤝 Open to collaboration and interesting projects
+- 📫 Reach me at [EMAIL_KAMU@gmail.com](pasyavxgmail.com)
+  
 ## 📊 GitHub Stats
 
 <p align="center">
