@@ -16,6 +16,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/mgrndrabllmypsya/mgrndrabllmypsya/main/assets/stats.svg" alt="Pixel GitHub Stats" width="100%" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mgrndrabllmypsya/mgrndrabllmypsya/output/pixel-snake.svg" alt="Pixel snake" width="100%" />
+</p>
 
 ## 🛠️ Languages & Tools
 
