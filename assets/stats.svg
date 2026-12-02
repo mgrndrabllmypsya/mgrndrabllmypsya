@@ -1,7 +1,3 @@
-"""Bangun kartu pixel: kamar + streak + contribution activity.
-Mode online (GitHub Actions): ambil data asli lewat GraphQL.
-Mode contoh: python scripts/build_stats.py --sample
-"""
 import json, os, sys, math, urllib.request
 from datetime import date, datetime, timezone
 
