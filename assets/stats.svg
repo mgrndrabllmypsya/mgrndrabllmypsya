@@ -1,43 +1,80 @@
-"""Ambil statistik GitHub lalu isi template SVG pixel."""
-import json, os, sys, urllib.request
-from datetime import datetime, timezone
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace">
+  <rect width="800" height="320" fill="#0B1512"/>
+  <rect y="0" width="800" height="236" fill="#0F1D19"/>
 
-USER = os.environ.get("GH_USER") or (sys.argv[1] if len(sys.argv) > 1 else "")
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+  <rect x="20" y="24" width="220" height="196" fill="#0a2a2a"/>
+  <g>
+    <rect x="24" y="28" width="212" height="12" fill="#B8F0D8"/>
+    <rect x="24" y="52" width="212" height="12" fill="#8fd8c4"/>
+    <rect x="24" y="76" width="212" height="12" fill="#5fb8b0"/>
+    <rect x="24" y="100" width="212" height="12" fill="#3a9a9a"/>
+    <rect x="24" y="124" width="212" height="12" fill="#2a8c8c"/>
+    <rect x="24" y="148" width="212" height="12" fill="#1f6f72"/>
+    <rect x="24" y="172" width="212" height="12" fill="#195a5e"/>
+    <rect x="24" y="196" width="212" height="12" fill="#144a4e"/>
+    <animate attributeName="opacity" values="1;0.85;1" dur="4s" repeatCount="indefinite"/>
+  </g>
+  <rect x="20" y="24" width="220" height="196" fill="none" stroke="#1a2622" stroke-width="4"/>
 
-QUERY = """
-query($login:String!){
-  user(login:$login){
-    followers{totalCount}
-    contributionsCollection{contributionCalendar{totalContributions}}
-    repositories(ownerAffiliations:OWNER, isFork:false, first:100){
-      totalCount
-      nodes{stargazerCount}
-    }
-  }
-}"""
+  <rect x="262" y="30" width="30" height="30" fill="#1a2622"/>
+  <rect x="266" y="34" width="22" height="22" fill="#2b3833"/>
+  <rect x="276" y="38" width="2" height="10" fill="#B8F0D8"/>
+  <rect x="276" y="46" width="8" height="2" fill="#B8F0D8">
+    <animateTransform attributeName="transform" type="rotate" from="0 277 47" to="360 277 47" dur="60s" repeatCount="indefinite"/>
+  </rect>
 
-def fetch():
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"login": USER}}).encode(),
-        headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json"},
-    )
-    u = json.load(urllib.request.urlopen(req))["data"]["user"]
-    return {
-        "REPOS": u["repositories"]["totalCount"],
-        "FOLLOWERS": u["followers"]["totalCount"],
-        "CONTRIBS": u["contributionsCollection"]["contributionCalendar"]["totalContributions"],
-        "STARS": sum(n["stargazerCount"] for n in u["repositories"]["nodes"]),
-    }
+  <rect x="320" y="30" width="320" height="196" fill="#4a5a54"/>
+  <rect x="320" y="30" width="320" height="6" fill="#6b7d76"/>
+  <rect x="332" y="42" width="296" height="164" fill="#1e5bd8"/>
+  <rect x="332" y="42" width="296" height="164" fill="#3b82f6" opacity="0.25">
+    <animate attributeName="opacity" values="0.15;0.3;0.15" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="440" y="226" width="80" height="10" fill="#3a4a44"/>
+  <rect x="420" y="234" width="120" height="6" fill="#2b3833"/>
 
-def render(data):
-    svg = open("assets/stats-template.svg", encoding="utf-8").read()
-    data = {**data, "USER": USER, "UPDATED": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
-    for k, v in data.items():
-        svg = svg.replace("{{" + k + "}}", str(v))
-    open("assets/stats.svg", "w", encoding="utf-8").write(svg)
+  <g fill="#E8F4FF" font-size="15" font-weight="bold">
+    <text x="346" y="66" fill="#B8F0D8">&gt; PLAYER: mgrndrabllmypsya</text>
+    <text x="346" y="96">REPOS ........ 6</text>
+    <text x="346" y="122">FOLLOWERS .... 7</text>
+    <text x="346" y="148">COMMITS/YR ... 48</text>
+    <text x="346" y="174">STARS ........ 0</text>
+    <text x="346" y="196" fill="#B8F0D8" font-size="11">UPDATED 2026-12-02</text>
+  </g>
+  <rect x="600" y="184" width="10" height="16" fill="#B8F0D8">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 
-if __name__ == "__main__":
-    render(fetch())
+  <rect x="670" y="60" width="100" height="176" fill="#3a4a44"/>
+  <rect x="670" y="60" width="100" height="6" fill="#6b7d76"/>
+  <rect x="682" y="80" width="76" height="10" fill="#1a2622"/>
+  <rect x="682" y="100" width="76" height="10" fill="#1a2622"/>
+  <rect x="682" y="120" width="76" height="10" fill="#1a2622"/>
+  <rect x="740" y="200" width="10" height="10" fill="#E8A33D">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
 
+  <rect x="0" y="236" width="800" height="14" fill="#2b3833"/>
+  <rect x="0" y="250" width="800" height="70" fill="#14201c"/>
+  <rect x="0" y="250" width="800" height="4" fill="#0B1512"/>
+  <rect x="40" y="268" width="150" height="40" fill="#1a2622"/>
+  <rect x="100" y="282" width="30" height="6" fill="#6b7d76"/>
+
+  <rect x="200" y="196" width="110" height="40" fill="#c0392b"/>
+  <rect x="200" y="196" width="110" height="8" fill="#e05a47"/>
+  <rect x="216" y="176" width="40" height="28" fill="#1a2622"/>
+  <rect x="226" y="166" width="22" height="14" fill="#0B1512"/>
+  <rect x="290" y="206" width="30" height="24" fill="#d96aa0"/>
+  <text x="250" y="160" fill="#B8F0D8" font-size="12" font-weight="bold">z
+    <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+  <text x="264" y="146" fill="#B8F0D8" font-size="16" font-weight="bold">Z
+    <animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+  </text>
+
+  <rect x="624" y="216" width="14" height="20" fill="#c0392b"/>
+  <rect x="624" y="216" width="14" height="4" fill="#e8e8e8"/>
+  <rect x="300" y="222" width="14" height="14" fill="#E8A33D"/>
+  <rect x="314" y="226" width="4" height="6" fill="#E8A33D"/>
+
+  <text x="400" y="296" fill="#2A8C8C" font-size="11" text-anchor="middle">PIXEL STATS · GITHUB PROFILE</text>
+</svg>
