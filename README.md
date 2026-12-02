@@ -5,29 +5,13 @@
 ## 📌 About Me
 - 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-## 📊 GitHub Stats & Trophies
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=B8F0D8&center=true&vCenter=true&width=435&lines=PLAYER+STATS;LOADING...;READY+PLAYER+1" alt="Pixel title" />
+  <img src="https://raw.githubusercontent.com/mgrndrabllmypsya/mgrndrabllmypsya/main/assets/stats.svg" alt="Pixel GitHub Stats" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mgrndrabllmypsya&hide_border=false&border_radius=0&cache_seconds=86400&background=0B1512&stroke=2A8C8C&ring=3B82F6&fire=E8A33D&currStreakNum=B8F0D8&sideNums=B8F0D8&currStreakLabel=E8A33D&sideLabels=2A8C8C&dates=6B8F8A" alt="GitHub Streak" />
-</p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mgrndrabllmypsya&show_icons=true&hide_border=false&border_radius=0&bg_color=0B1512&border_color=2A8C8C&title_color=B8F0D8&text_color=9FC9BF&icon_color=3B82F6&ring_color=E8A33D&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mgrndrabllmypsya&layout=compact&hide_border=false&border_radius=0&bg_color=0B1512&border_color=2A8C8C&title_color=B8F0D8&text_color=9FC9BF&cache_seconds=86400" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mgrndrabllmypsya&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mgrndrabllmypsya&bg_color=0B1512&color=B8F0D8&line=2A8C8C&point_color=E8A33D&area=true&area_color=2A8C8C&hide_border=false&border_radius=0&title_color=B8F0D8" alt="Activity Graph" />
-</p>
 ## 🛠️ Languages & Tools
 
 ## Programming Languages
