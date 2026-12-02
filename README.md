@@ -9,7 +9,7 @@
 - ☁️ Familiar with Google Cloud, Git, and VS Code
 - 🌱 Currently exploring Python for data analysis
 - 🤝 Open to collaboration and interesting projects
-- 📫 Reach me at [EMAIL_KAMU@gmail.com](pasyavxgmail.com)
+- 📫 Reach me at pasyavx@gmail.com
   
 ## 📊 GitHub Stats
 
@@ -24,6 +24,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" />
 </p>
 
 ## Frontend
