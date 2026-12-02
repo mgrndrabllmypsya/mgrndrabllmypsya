@@ -50,6 +50,7 @@
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://img.shields.io/badge/RapidMiner-0B1512?style=for-the-badge&color=2A8C8C" alt="RapidMiner" />
 </p>
 
 ## 🔗 Connect with Me
